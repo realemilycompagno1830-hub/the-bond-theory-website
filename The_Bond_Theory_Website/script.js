@@ -1,11 +1,2 @@
 "use strict";
-
-document.addEventListener("DOMContentLoaded", () => {
-  const buyButton = document.querySelector(".buy-button");
-
-  if (!buyButton) return;
-
-  buyButton.addEventListener("click", () => {
-    buyButton.setAttribute("aria-busy", "true");
-  });
-});
+document.addEventListener("DOMContentLoaded",()=>{const checkout=document.querySelector(".buy-button");if(checkout)checkout.addEventListener("click",()=>checkout.setAttribute("aria-label","Opening secure Selar checkout"));});
