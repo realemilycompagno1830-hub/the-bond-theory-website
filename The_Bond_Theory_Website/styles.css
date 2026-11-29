@@ -16,6 +16,25 @@ h1{font:600 clamp(43px,5.2vw,67px)/1.09 "Playfair Display",Georgia,serif;letter-
 .cover-area{position:relative;min-height:460px;display:flex;align-items:center;justify-content:center}.cover-halo{position:absolute;width:85%;aspect-ratio:1;border-radius:50%;background:rgba(178,138,76,.13);filter:blur(55px)}
 .cover{position:relative;z-index:1;display:block;width:min(100%,350px);max-height:450px;object-fit:contain;filter:drop-shadow(0 24px 25px rgba(53,35,28,.22));transition:transform .25s}.cover:hover{transform:translateY(-5px) rotate(-1deg)}
 .footer{min-height:62px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;color:var(--muted);font-size:9px;letter-spacing:1.2px}.footer strong{color:var(--espresso)}
-@media(max-width:760px){.page{width:calc(100% - 38px)}.header{min-height:75px}.logo{width:140px;max-height:54px}.header-note{max-width:125px;text-align:right;font-size:7px;line-height:1.6;letter-spacing:1px}.hero{grid-template-columns:1fr;gap:22px;padding:37px 0 30px}.copy{order:1}h1{font-size:clamp(39px,10.5vw,53px);letter-spacing:-1px}.description{margin-top:17px;font-size:14px}.eyebrow{margin-bottom:16px}.product-title{margin-top:22px;font-size:18px}.price-line{margin-top:17px}.price-line strong{font-size:35px}.buy-button{min-height:56px}.cover-area{order:2;min-height:0;padding:10px 0 0}.cover{width:min(64%,245px);max-height:310px}.footer{min-height:55px;font-size:8px;letter-spacing:.7px}}
-@media(max-width:360px){.page{width:calc(100% - 28px)}h1{font-size:37px}.price-line span{font-size:8px}}
+@media(max-width:760px){
+.page{width:calc(100% - 38px);min-height:100svh}
+.header{min-height:70px}.logo{width:136px;max-height:50px}.header-note{max-width:125px;text-align:right;font-size:7px;line-height:1.5;letter-spacing:1px}
+.hero{position:relative;display:block;padding:29px 0 24px}
+.copy{max-width:none}
+.eyebrow{max-width:61%;font-size:8px;letter-spacing:1.7px;line-height:1.6;margin:3px 0 13px}
+h1{width:64%;font-size:clamp(29px,8.3vw,39px);line-height:1.07;letter-spacing:-.8px}
+.cover-area{position:absolute;top:4px;right:0;width:34%;min-height:0;height:205px;display:flex;align-items:flex-start;justify-content:center}
+.cover-halo{width:120%;top:15%;filter:blur(32px)}
+.cover{width:100%;max-height:195px;object-fit:contain;filter:drop-shadow(0 12px 14px rgba(53,35,28,.2))}
+.description{max-width:100%;margin-top:20px;font-size:13px;line-height:1.65}
+.product-title{margin-top:18px;font-size:17px;line-height:1.25}
+.format{margin-top:6px;font-size:8px;letter-spacing:1.7px}
+.price-line{margin-top:15px;gap:11px}.price-line strong{font-size:34px}.price-line span{font-size:8px;letter-spacing:1px}
+.buy-button{width:100%;min-height:55px;margin-top:14px;padding:0 19px;font-size:10px}
+.secure-note{margin-top:9px;font-size:9px}
+.footer{min-height:48px;font-size:7px;letter-spacing:.7px}
+}
+@media(max-width:370px){
+.page{width:calc(100% - 30px)}h1{font-size:29px;width:63%}.cover-area{width:33%;height:180px}.cover{max-height:175px}.description{font-size:12px}.product-title{font-size:16px}
+}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition-duration:.01ms!important}}
